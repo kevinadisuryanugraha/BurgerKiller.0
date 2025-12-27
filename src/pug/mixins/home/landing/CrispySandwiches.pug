@@ -1,0 +1,17 @@
+append variables
+  -
+    var sandwich = [
+      {
+        image:'crispy-sandwiches.png',
+        rounded:'rounded-top rounded-md-end rounded-md-top-0',
+        order: 'order-0 order-md-1',
+        title:'Penawaran terbaik  <span class="text-primary"> Sandwich Renyah</span>',
+        text:'Nikmati sandwich ukuran besar. Lengkapi harimu dengan sandwich yang sempurna.'
+      },
+    ]
+
+mixin CrispySandwiches 
+  +Section.pb-5.pt-8 
+    .row 
+      .col-12
+        +CardText(sandwich[0])
